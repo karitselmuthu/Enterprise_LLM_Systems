@@ -1,4 +1,5 @@
 # Enterprise_LLM_Systems
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise_LLM_Systems?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Systems/languages)
 An enterprise-grade LLM systems engineering project focused on scalable model serving, distributed training concepts, inference optimization, KV caching, speculative decoding, Flash Attention, performance benchmarking, and hardware-aware deployment.
 # Problem statement
 Enterprise applications require LLMs that can handle increasing workloads while maintaining acceptable latency, throughput, resource utilization, and operational costs.
